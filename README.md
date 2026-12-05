@@ -14,7 +14,7 @@ An MVP for detecting suspicious messages and URLs before users lose money or per
 cd backend
 mvn spring-boot:run
 ```
-API runs at `http://localhost:8080`.
+API runs at `https://scamshield-api-bowc.onrender.com`.
 
 ### 2. Frontend
 In another terminal:

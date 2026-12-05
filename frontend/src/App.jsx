@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { ShieldCheck, ScanSearch, Link2, MessageSquareText, AlertTriangle, CheckCircle2, LockKeyhole, ArrowRight, LoaderCircle, RotateCcw } from 'lucide-react'
 
-const API = import.meta.env.VITE_API_URL || 'http://localhost:8080'
+const API = import.meta.env.VITE_API_URL || 'https://scamshield-api-bowc.onrender.com'
 const examples = [
   'URGENT: Your bank KYC will expire today. Your account will be blocked. Share your OTP immediately to avoid suspension.',
   'Congratulations! You have won a prize. Pay a processing fee now to claim your reward.',
