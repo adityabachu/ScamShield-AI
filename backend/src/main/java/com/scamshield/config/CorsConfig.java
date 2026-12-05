@@ -1,3 +1,4 @@
+
 package com.scamshield.config;
 
 import org.springframework.context.annotation.Bean;
@@ -7,14 +8,22 @@ import org.springframework.web.servlet.config.annotation.WebMvcConfigurer;
 
 @Configuration
 public class CorsConfig {
+
     @Bean
-    WebMvcConfigurer corsConfigurer() {
+    public WebMvcConfigurer corsConfigurer() {
         return new WebMvcConfigurer() {
             @Override
             public void addCorsMappings(CorsRegistry registry) {
                 registry.addMapping("/api/**")
-                        .allowedOrigins("http://localhost:5173")
-                        .allowedMethods("GET", "POST", "OPTIONS");
+                        .allowedOrigins(
+                                "http://localhost:5173",
+                                "https://scam-shield-ai-nine-rho.vercel.app"
+                        )
+                        .allowedMethods(
+                                "GET", "POST", "PUT",
+                                "DELETE", "OPTIONS"
+                        )
+                        .allowedHeaders("*");
             }
         };
     }

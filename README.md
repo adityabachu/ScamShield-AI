@@ -26,7 +26,7 @@ npm run dev
 Open the URL printed by Vite (normally `http://localhost:5173`).
 
 ## API
-`POST http://localhost:8080/api/analyze`
+`POST https://scamshield-api-bowc.onrender.com`
 
 ```json
 {
